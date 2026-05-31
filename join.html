@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join as a Worker | KINETIC HANDS</title>
+    <link rel="icon" type="image/png" href="Black and White Modern Initial K Business Logo copy.png">
+    
+    <!-- Bootstrap 5.3.2 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Poppins Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        :root {
+            --primary-purple: #5c14db;
+            --dark-purple: #3a0ca3;
+            --accent-yellow: #ffb703;
+        }
+
+        /* FIXED NON-COLLAPSING NAVBAR */
+        .navbar-custom {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 15px 0;
+        }
+        .nav-links-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .nav-links-wrapper a {
+            color: #4a4a4a;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .nav-links-wrapper a:hover, .nav-links-wrapper a.active {
+            color: var(--primary-purple);
+        }
+
+        /* HERO SECTION */
+        .worker-hero {
+            background: linear-gradient(135deg, #7209b7 0%, var(--primary-purple) 100%);
+            color: white;
+            padding: 80px 0 120px 0;
+            text-align: center;
+        }
+
+        /* BENEFITS SECTION */
+        .benefits-container {
+            margin-top: -60px;
+            position: relative;
+            z-index: 10;
+            margin-bottom: 50px;
+        }
+        .benefit-card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+            padding: 30px 20px;
+            text-align: center;
+            height: 100%;
+            border: 1px solid rgba(0,0,0,0.02);
+            transition: transform 0.2s ease;
+        }
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+        .benefit-icon {
+            font-size: 2.5rem;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        /* FORM STYLING */
+        .worker-form-container {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+            padding: 40px;
+            margin-bottom: 60px;
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+        .form-instructions {
+            color: #6c757d;
+            margin-bottom: 30px;
+        }
+        .form-label {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #495057;
+        }
+        .form-control, .form-select {
+            border: 1px solid #ced4da;
+            padding: 12px;
+            border-radius: 8px;
+            background-color: #fdfdfd;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: var(--primary-purple);
+            box-shadow: 0 0 0 0.25rem rgba(92, 20, 219, 0.25);
+            background-color: #fff;
+        }
+        .register-btn {
+            background-color: var(--accent-yellow);
+            color: #000;
+            font-weight: 600;
+            padding: 14px;
+            border-radius: 8px;
+            border: none;
+            width: 100%;
+            transition: all 0.2s ease;
+        }
+        .register-btn:hover {
+            background-color: #e5a400;
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. NAVIGATION BAR (STRICTLY NON-COLLAPSING) -->
+    <nav class="navbar-custom sticky-top">
+        <div class="container d-flex justify-content-between align-items-center">
+            
+            <!-- Logo & Brand Alignment -->
+            <a class="d-flex align-items-center text-decoration-none" href="index.html">
+                <img src="Black and White Modern Initial K Business Logo copy.png" 
+                     alt="KINETIC HANDS Logo" 
+                     class="me-2 rounded-3" 
+                     style="width: 40px; height: 40px; object-fit: contain;">
+                <span class="fw-bold tracking-tight text-dark fs-5">KINETIC HANDS</span>
+            </a>
+
+            <!-- Un-collapsible Nav Links Array -->
+            <div class="nav-links-wrapper">
+                <a href="index.html">Home</a>
+                <a href="hire.html">Hire Technicians</a>
+                <a href="why-us.html">Why Us</a>
+                <a href="#" class="active">Join as Worker</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <section class="worker-hero">
+        <div class="container">
+            <h1 class="display-5 fw-bold mb-3">Get Regular Daily Wage Work</h1>
+            <p class="lead max-width-md mx-auto opacity-90" style="max-width: 700px;">Register your skill today and connect with trusted companies looking for your expertise. Steady work, guaranteed daily payouts.</p>
+        </div>
+    </section>
+
+    <!-- 3. BENEFITS CARDS SECTION -->
+    <section class="container benefits-container">
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-4">
+                <div class="benefit-card">
+                    <span class="benefit-icon">💰</span>
+                    <h5 class="fw-bold">Daily Payouts</h5>
+                    <p class="text-muted small mb-0">Get your hard-earned money directly at the end of the shift securely.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card">
+                    <span class="benefit-icon">🛡️</span>
+                    <h5 class="fw-bold">Verified Safe Sites</h5>
+                    <p class="text-muted small mb-0">Work exclusively with fully licensed, safe, and background-vetted companies.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card">
+                    <span class="benefit-icon">📈</span>
+                    <h5 class="fw-bold">More Gigs</h5>
+                    <p class="text-muted small mb-0">No more sitting around waiting. Choose and schedule flexible jobs straight from your smartphone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. WORKER REGISTRATION FORM -->
+    <main class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <div class="worker-form-container">
+                    <h3 class="fw-bold text-center mb-1">Worker Registration Form</h3>
+                    <p class="text-center form-subtitle small">Fill in your details, and our local team will call you within 24 hours to verify your profile.</p>
+                    
+                    <form action="#" method="POST">
+                        <div class="mb-3">
+                            <label for="fullname" class="form-label">Your Full Name</label>
+                            <input type="text" class="form-control" id="fullname" name="fullname" placeholder="e.g., Rajesh Kumar" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Mobile Number (WhatsApp Preferred)</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light text-muted"><i class="bi bi-whatsapp"></i></span>
+                                <input type="tel" class="form-control" id="phone" name="phone" placeholder="e.g., +91 98765 43210" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="city" class="form-label">Your Current City / Local Area</label>
+                            <input type="text" class="form-control" id="city" name="city" placeholder="e.g., Sector 62, Noida" required>
+                        </div>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label for="skill" class="form-label">Select Your Main Trade / Skill</label>
+                                <select class="form-select" id="skill" name="skill" required>
+                                    <option value="" disabled selected>What work do you do?</option>
+                                    <option value="electrician">⚡ Electrician (Wiring / Repairs)</option>
+                                    <option value="laborer">🏗️ General Laborer (Site Help)</option>
+                                    <option value="plumber">🛠️ Plumber</option>
+                                    <option value="carpenter">📐 Carpenter</option>
+                                    <option value="painter">🎨 Painter</option>
+                                    <option value="welder">🔥 Welder</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="experience" class="form-label">Years of Experience</label>
+                                <select class="form-select" id="experience" name="experience" required>
+                                    <option value="" disabled selected>How long have you worked?</option>
+                                    <option value="helper">Helper / Beginner (&lt; 1 year)</option>
+                                    <option value="1-3">1 to 3 Years</option>
+                                    <option value="3-5">3 to 5 Years</option>
+                                    <option value="5plus">Master Technician (5+ Years)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn register-btn shadow-sm py-3"><i class="bi bi-person-plus-fill me-2"></i>Register to Get Jobs</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bootstrap Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

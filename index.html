@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Black and White Modern Initial K Business Logo copy.png">
+    <title>Connecting Skilled Workers with Great Opportunities | KINETIC HANDS</title>
+   
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #ffffff;
+            color: #333;
+        }
+        
+        /* Custom Colors based on Image */
+        :root {
+            --primary-purple: #5c14db;
+            --dark-purple: #3a0ca3;
+            --accent-yellow: #ffb703;
+            --light-bg: #f8f9fa;
+        }
+
+        /* Navbar Customizations */
+        .navbar {
+            background-color: #ffffff !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 15px 0;
+        }
+        .navbar-nav .nav-link {
+            color: #4a4a4a !important;
+            font-weight: 500;
+            margin: 0 10px;
+        }
+        .navbar-nav .nav-link:hover {
+            color: var(--primary-purple) !important;
+        }
+        .btn-login {
+            border: 1px solid var(--primary-purple);
+            color: var(--primary-purple);
+            border-radius: 8px;
+            padding: 6px 20px;
+            font-weight: 500;
+        }
+        .btn-post-job {
+            background-color: var(--primary-purple);
+            color: white;
+            border-radius: 8px;
+            padding: 6px 20px;
+            font-weight: 500;
+        }
+
+        /* Hero Section Gradient and Angle */
+        .hero-section {
+            background: linear-gradient(135deg, #7209b7 0%, var(--primary-purple) 100%);
+            color: white;
+            padding: 100px 0 140px 0;
+            position: relative;
+        }
+        .btn-hero-find {
+            background-color: var(--accent-yellow);
+            color: #000;
+            font-weight: 600;
+            border-radius: 8px;
+            padding: 12px 24px;
+        }
+        .btn-hero-hire {
+            border: 1px solid white;
+            color: white;
+            font-weight: 600;
+            border-radius: 8px;
+            padding: 12px 24px;
+        }
+        .hero-img-container img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Floating Stats Bar */
+        .stats-counter-bar {
+            margin-top: -60px;
+            position: relative;
+            z-index: 10;
+        }
+        .stats-card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            padding: 30px;
+        }
+
+        /* Category Grid */
+        .category-card {
+            border: 1px solid #e9ecef;
+            border-radius: 12px;
+            padding: 25px 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            background: white;
+        }
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-color: var(--primary-purple);
+        }
+        .category-icon {
+            font-size: 2rem;
+            color: var(--primary-purple);
+            margin-bottom: 10px;
+        }
+
+        /* How It Works Split Tracks */
+        .track-box {
+            border-radius: 16px;
+            padding: 40px;
+            height: 100%;
+        }
+        .track-business {
+            background-color: #f4eeff;
+        }
+        .track-worker {
+            background-color: #fffbeb;
+        }
+        .step-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .track-business .step-circle { background-color: var(--primary-purple); color: white; }
+        .track-worker .step-circle { background-color: var(--accent-yellow); color: black; }
+
+        /* Testimonials */
+        .testimonial-card {
+            background: white;
+            border: 1px solid #e9ecef;
+            border-radius: 16px;
+            padding: 30px;
+        }
+        .user-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        /* Bottom Footer / CTA banner */
+        .cta-banner {
+            background-color: var(--dark-purple);
+            color: white;
+            border-radius: 24px;
+            padding: 50px;
+        }
+        .footer-dark {
+            background-color: #0b031a;
+            color: #a3a3a3;
+            padding: 60px 0 30px 0;
+            font-size: 0.9rem;
+        }
+        .footer-dark h5 {
+            color: white;
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+        .footer-dark a {
+            color: #a3a3a3;
+            text-decoration: none;
+        }
+        .footer-dark a:hover {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="Black and White Modern Initial K Business Logo copy.png" 
+                 alt="KINETIC HANDS Logo" 
+                 class="me-2 rounded-3" 
+                 style="width: 40px; height: 40px; object-fit: contain;">
+            
+            <span class="fw-bold tracking-tight text-dark">KINETIC HANDS</span>
+        </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="hire.html">Find Workers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="join.html">Find Jobs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="why-us.html">Why Us</a></li>
+                   
+                </ul>
+               
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h1 class="display-4 fw-bold mb-3">Connecting Skilled <span style="color: var(--accent-yellow);">Workers</span> with Great Opportunities</h1>
+                    <p class="lead mb-4 opacity-90">Find verified workers for your business or discover daily work opportunities near you smoothly and securely.</p>
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <a href="hire.html" class="btn btn-hero-hire"><i class="bi bi-people me-2"></i>Hire Workers</a>
+                        <a href="join.html" class="btn btn-hero-find"><i class="bi bi-briefcase me-2"></i>Find Work</a>
+                    </div>
+                    <p class="small opacity-75"><i class="bi bi-check-circle-fill me-2"></i>Join 5000+ workers and 700+ businesses already using KINETIC HANDS</p>
+                </div>
+                <div class="col-lg-6 text-center hero-img-container">
+                    <img src="igorovsyannykov-active-2739217 copy.jpg" alt="Skilled Workers Group" class="img-fluid rounded-3 shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container stats-counter-bar">
+        <div class="stats-card">
+            <div class="row text-center g-4">
+                <div class="col-md-3 border-end border-light-subtle">
+                    <h3 class="fw-bold text-purple" style="color: var(--primary-purple);">5,000+</h3>
+                    <p class="text-muted mb-0">Verified Workers</p>
+                </div>
+                <div class="col-md-3 border-end border-light-subtle">
+                    <h3 class="fw-bold text-purple" style="color: var(--primary-purple);">700+</h3>
+                    <p class="text-muted mb-0">Businesses</p>
+                </div>
+                <div class="col-md-3 border-end border-light-subtle">
+                    <h3 class="fw-bold text-purple" style="color: var(--primary-purple);">10,000+</h3>
+                    <p class="text-muted mb-0">Jobs Completed</p>
+                </div>
+                <div class="col-md-3">
+                    <h3 class="fw-bold text-purple" style="color: var(--primary-purple);">20+</h3>
+                    <p class="text-muted mb-0">Cities Covered</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="py-5 my-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Popular Worker Categories</h2>
+            </div>
+            <div class="row row-cols-2 row-cols-md-4 g-4 mb-4">
+                <div class="col">
+                    <div class="category-card">
+                        <i class="bi bi-lightbulb category-icon"></i>
+                        <h6 class="fw-bold mb-0">Electrician</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-card">
+                        <i class="bi bi-droplet category-icon"></i>
+                        <h6 class="fw-bold mb-0">Plumber</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-card">
+                        <i class="bi bi-tools category-icon"></i>
+                        <h6 class="fw-bold mb-0">Carpenter</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-card">
+                        <i class="bi bi-paint-bucket category-icon"></i>
+                        <h6 class="fw-bold mb-0">Painter</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-card">
+                        <i class="bi bi-bricks category-icon"></i>
+                        <h6 class="fw-bold mb-0">Mason</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-card">
+                        <i class="bi bi-snow category-icon"></i>
+                        <h6 class="fw-bold mb-0">AC Technician</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-card">
+                        <i class="bi bi-vector-pen category-icon"></i>
+                        <h6 class="fw-bold mb-0">Welder</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-card">
+                        <i class="bi bi-car-front category-icon"></i>
+                        <h6 class="fw-bold mb-0">Driver</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#" class="btn btn-outline-primary px-4" style="color: var(--primary-purple); border-color: var(--primary-purple);">View All Categories</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">How It Works</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="track-box track-business">
+                        <h4 class="fw-bold mb-2 text-dark">For Businesses</h4>
+                        <p class="text-muted mb-4">Hire the right worker in 3 simple steps</p>
+                        <div class="row text-center g-3">
+                            <div class="col-4">
+                                <div class="step-circle">1</div>
+                                <h6 class="fw-bold text-sm">Post Requirement</h6>
+                            </div>
+                            <div class="col-4">
+                                <div class="step-circle">2</div>
+                                <h6 class="fw-bold text-sm">Get Matched</h6>
+                            </div>
+                            <div class="col-4">
+                                <div class="step-circle">3</div>
+                                <h6 class="fw-bold text-sm">Hire Instantly</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="track-box track-worker">
+                        <h4 class="fw-bold mb-2 text-dark">For Workers</h4>
+                        <p class="text-muted mb-4">Find daily work and grow your career</p>
+                        <div class="row text-center g-3">
+                            <div class="col-4">
+                                <div class="step-circle">1</div>
+                                <h6 class="fw-bold text-sm">Create Profile</h6>
+                            </div>
+                            <div class="col-4">
+                                <div class="step-circle">2</div>
+                                <h6 class="fw-bold text-sm">Get Job Alerts</h6>
+                            </div>
+                            <div class="col-4">
+                                <div class="step-circle">3</div>
+                                <h6 class="fw-bold text-sm">Work & Earn</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Why Choose KINETIC HANDS?</h2>
+            </div>
+            <div class="row g-4 text-center text-md-start">
+                <div class="col-md-4">
+                    <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3">
+                        <div class="p-3 rounded-circle bg-light text-primary"><i class="bi bi-shield-check fs-3" style="color: var(--primary-purple);"></i></div>
+                        <div>
+                            <h6 class="fw-bold mb-1">Verified Workers</h6>
+                            <p class="text-muted small">Every worker is vetted background verified for your peace of mind.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex flex-column flex-md-
